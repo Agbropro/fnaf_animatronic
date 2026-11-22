@@ -1,12 +1,13 @@
 
 from src.ports.animatronic import AnimatronicBehaviour
 from src.domain.enums import Location
+from src.domain.schemas import Animatronic
 import random 
 
 class FNAF1Behaviour(AnimatronicBehaviour):
 
-    def __init__(self, ai_level):
-        self.ai_level = ai_level
+    def __init__(self, animatronic : Animatronic):
+        self.animatronic = animatronic
         self.stage = 0
         self.current_position
     
@@ -23,7 +24,10 @@ class FNAF1Behaviour(AnimatronicBehaviour):
         if dice_roll > 20 or dice_roll < 1:
             return False
         
-        return dice_roll <= self.ai_level
+        return dice_roll <= self.animatronic.ai_level
+    
+    def update_position(self,):
+        
         
     def update_ai(self, modifier: int):
         # update animatronics ai based on modifier

@@ -1,15 +1,18 @@
-from dataclasses import dataclass
-from src.domain.enums import Cameras
+from dataclasses import dataclass, field
+from src.domain.enums import Location
 
 @dataclass(slots=True)
 class Animatronic:
     id:                     int
     name:                   str
-    current_position:       int
+    current_position:       str
+    
     opportunity_interval:   float
+    timer:                  float
+    stall_timer:            float
+    
     ai_level:               int
     stage:                  int #for foxy
-    cam_open_failure:            bool # for freddy and foxy
-    allowed_paths:          dict[str,list[str]]
+    allowed_paths: dict[Location, list[Location]] = field(default_factory=dict)
     
     
