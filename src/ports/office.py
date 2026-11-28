@@ -7,3 +7,4 @@ class OfficeInterface(ABC):
     def flashlight(location: Location):
         ...
     
+    @abstractmethod

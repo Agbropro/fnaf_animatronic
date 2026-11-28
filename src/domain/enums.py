@@ -1,6 +1,6 @@
-from enum import Enum,StrEnum
+from enum import Enum
 
-class Location(StrEnum):
+class Location(Enum):
     # Office / Doors
     L_DOOR = "Left Door"
     R_DOOR = "Right Door"

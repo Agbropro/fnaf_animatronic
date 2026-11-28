@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from domain.enums import Cameras
+from src.domain.enums import Location
 
 class AnimatronicBehaviour(ABC):
     
@@ -12,7 +12,7 @@ class AnimatronicBehaviour(ABC):
         ...
         
     @abstractmethod
-    def update_position(self,allowed_paths: list[Cameras]):
+    def update_position(self,allowed_paths: list[Location]):
         ...
         
     @abstractmethod
