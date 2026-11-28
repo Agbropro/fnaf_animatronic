@@ -12,7 +12,7 @@ class AnimatronicBehaviour(ABC):
         ...
         
     @abstractmethod
-    def update_position(self,allowed_paths: list[Location]):
+    def update(self):
         ...
         
     @abstractmethod

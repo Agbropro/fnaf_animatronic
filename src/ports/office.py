@@ -4,7 +4,9 @@ from src.domain.enums import Location
 class OfficeInterface(ABC):
     
     @abstractmethod
-    def flashlight(location: Location):
+    def lights(self):
         ...
     
     @abstractmethod
+    def door_system(self):
+        ...
