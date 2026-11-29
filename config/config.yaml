@@ -1,0 +1,9 @@
+animatronics:
+  CHICA:
+    icon: data/fnaf1/icon/chica.png  # Set to a project-relative path, e.g. data/icons/chica.png
+    icon_size: 75  # Maximum width and height on the map, in pixels
+    jumpscare_animation: data/fnaf1/jumpscare/chica-chica-rizz.gif
+  BONNIE:
+    icon: data/fnaf1/icon/bonnie.png  # Set to a project-relative path, e.g. data/icons/bonnie.png
+    icon_size: 75
+    jumpscare_animation: data/fnaf1/jumpscare/bonnie.gif
